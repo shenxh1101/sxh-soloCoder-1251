@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-06-13T01:18:33.821332",
+  "root": "D:\\code\\TraeProjects\\1251",
+  "total_files": 14,
+  "code_files": 7,
+  "config_files": 1,
+  "doc_files": 5,
+  "build_files": 0,
+  "other_files": 1,
+  "max_depth": 1,
+  "avg_depth": 0.93,
+  "naming_style_distribution": {
+    "snake_case": 11,
+    "unknown": 2,
+    "PascalCase": 1
+  },
+  "naming_inconsistencies": [
+    {
+      "subfolder": "chaos_meter.egg-info",
+      "style": "PascalCase",
+      "dominant_style": "snake_case",
+      "files": [
+        "chaos_meter.egg-info\\SOURCES.txt"
+      ],
+      "count": 1
+    }
+  ],
+  "deep_folders": [],
+  "zombie_files": [],
+  "zombie_count": 0,
+  "score": {
+    "naming_score": 13.833333333333336,
+    "depth_score": 0.0,
+    "config_ratio_score": 0.0,
+    "zombie_score": 0.0,
+    "structure_score": 0.0,
+    "total": 3
+  }
+}
